@@ -1,0 +1,34 @@
+# ============================================
+# Unreal Engine `.gitignore`
+# ============================================
+
+# 1. 언리얼 엔진 자동 생성 임시/빌드/캐시 폴더
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# 2. Visual Studio / Rider / IDE 관련 임시 설정 파일
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+
+# 3. 로컬 전용 설정 및 로그 파일
+LocalBuilds/
+*.log
+
+# 4. OS 자동 생성 임시 파일
+.DS_Store
+Thumbs.db
+
+# 5. 오토세이브 임시 에셋
+Saved/Autosaves/
